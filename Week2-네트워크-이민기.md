@@ -13,10 +13,8 @@
     - 클라이언트와 네트워크 사이에서 통신을 중계해주는 서비스를 말합니다.
     - 프록시 서버를 사용함에 있어서 생기는 장점으로는 정적 리소스 캐싱에 따른 응답속도 향상 및 익명 접속(보안면에서) 등이 있습니다.
     - 프록시는 요청하는 End Point와 감춰지는 대상에 따라 프론트 프록시, 리버스 프록시로 나누어집니다.
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0933f602-52dd-477c-9712-226293f2e6af/Untitled.png)
-    
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0babd635-adc8-4040-8421-ddc8e7167e9b/Untitled.png)
+    ![image](https://github.com/code-appender/cs-study/assets/51530417/5e79be1d-1aa2-4e93-bcd3-a79e9ea2f719)
+    ![image](https://github.com/code-appender/cs-study/assets/51530417/e040d93a-5bfb-4a1a-b094-cd7be9081521)
     
 - 서브넷 마스크에 대해서 설명해주세요
     - IP 주소는 한정적인 자원임으로, 이를 효율적으로 사용하기 위해서 네트워크는 서브넷팅이라는 작업을 통해 더 작은 단위의 네트워크로 분류합니다. 이 때 서브넷에서의 접속을 할 때는 필요하지 않는 IP 주소들을 마스크(Mask)로 덧입혀버리는데, 이걸 서브넷 마스크라고 합니다.
