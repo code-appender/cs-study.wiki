@@ -62,13 +62,13 @@ https://hudi.blog/cookie-and-session/
 - 최소 응답 시간 방식
     - 가장 적은 연결 상태와 가장 짧은 응답 시간을 보이는 서버에 우선적으로 로드를 배분하는 방식
 
-L4/ L7 로드 밸런싱 
+### L4/ L7 로드 밸런싱 
 
 ![image](https://github.com/code-appender/cs-study/assets/51548333/e28135c9-1dbf-46e0-ad58-2db5a89f8f4c)
 
 [[로드 밸런싱에 대해 알아보자!](https://tecoble.techcourse.co.kr/post/2021-11-07-load-balancing/)](https://tecoble.techcourse.co.kr/post/2021-11-07-load-balancing/)
 
-### 프록시에 대해서 설명해주세요
+## 프록시에 대해서 설명해주세요
 
 내부 네트워크에서 인터넷 접속을 할때에 빠른 액세스나 안전한 통신등을 확보하기 위한 중계서버이다.
 
@@ -98,7 +98,7 @@ L4/ L7 로드 밸런싱
 
 [[프록시(Proxy)란??](https://velog.io/@younghyun/%ED%94%84%EB%A1%9D%EC%8B%9CProxy%EB%9E%80)](https://velog.io/@younghyun/프록시Proxy란)
 
-### 서브넷 마스크에 대해서 설명해주세요
+## 서브넷 마스크에 대해서 설명해주세요
 
 IP 주소를 네트워크 및 호스트 주소와 분리한다.
 
@@ -110,7 +110,7 @@ IP 주소를 네트워크 및 호스트 주소와 분리한다.
 
 [[IP란?, 클래스, 서브넷마스크, 공인IP/사설IP](https://lahezy.tistory.com/110)](https://lahezy.tistory.com/110)
 
-### 매체 접근 제어 (Media Access Control)에 대해서 설명해주세요
+## 매체 접근 제어 (Media Access Control)에 대해서 설명해주세요
 
 [[맥 어드레스란 무엇인가? IP주소와 맥주소(MAC address) 차이, 맥 주소 확인하는 법 - 네트워크 기초](https://jhnyang.tistory.com/404)](https://jhnyang.tistory.com/404)
 
@@ -126,7 +126,7 @@ IP 주소를 네트워크 및 호스트 주소와 분리한다.
 
 [[맥 어드레스(MAC Address)란 무엇일까?](https://velog.io/@jybin96/%EB%A7%A5-%EC%96%B4%EB%93%9C%EB%A0%88%EC%8A%A4MAC-Address%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C)](https://velog.io/@jybin96/맥-어드레스MAC-Address란-무엇일까)
 
-### patch put post의 차이
+## patch put post의 차이
 
 **POST(create)**
 
@@ -147,7 +147,7 @@ IP 주소를 네트워크 및 호스트 주소와 분리한다.
 
 [[PUT vs PATCH & PUT vs POST](https://dev.to/mehmehmehlol/put-vs-patch-put-vs-post-56i9)](https://dev.to/mehmehmehlol/put-vs-patch-put-vs-post-56i9)
 
-### TCP/IP 혼잡 제어 기법이 왜 사용되는가?
+## TCP/IP 혼잡 제어 기법이 왜 사용되는가?
 
 송신 측에서 보내는 데이터의 양이 라우터가 처리할 수 있는 양을 초과하면 초과된 데이터는 라우터가 처리하지 못한다. 송신 측은 초과된 데이터를 손실 데이터로 간주하고 계속 재전송하여 네트워크를 혼잡하게 한다. 이런 상황을 예방하기 위해 송신 측의 전송 속도를 적절히 조절하는 혼잡 제어 기법이 사용된다. 대표적으로 AIMD, Slow Start, 빠른 재전송, 빠른 회복 등이 있다.
 
