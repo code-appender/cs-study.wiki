@@ -1,6 +1,6 @@
 # 2회차 스터디
 
-### OSI 7 Layer 또는 TCP/IP Layer에서 계층화하는 이유가 무엇인가요?
+## OSI 7 Layer 또는 TCP/IP Layer에서 계층화하는 이유가 무엇인가요?
 
 - 계층구조를 가짐으로써 데이터자체의 흐름을 각 구간별로 **데이터의 움직임**을 알 수 있
 
@@ -13,7 +13,7 @@
 
 > https://steady-coding.tistory.com/504
 
-### 현대 웹 에서는 비연결성을 해결방법을 설명해주세요.
+## 현대 웹 에서는 비연결성을 해결방법을 설명해주세요.
 
 비 연결성: HTTP 요청과 응답을 한번 맺으면 연결을 바로 끊어낸다.
 
@@ -33,7 +33,7 @@
 
 https://hudi.blog/cookie-and-session/
 
-### 로드 밸런싱이란 무엇인가요
+## 로드 밸런싱이란 무엇인가요
 
 - 서가 처리해야할 업무 혹은 요청을 여러대의 서버로 나누어 처리하는 것을 의미한다.
 - 한대의 서버로 부하가 집중되지 않도록 트랙픽을 관리하는 것이다.
@@ -64,7 +64,7 @@ https://hudi.blog/cookie-and-session/
 
 L4/ L7 로드 밸런싱 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f83f53d8-372a-4731-bca5-9e8d046a610b/Untitled.png)
+![image](https://github.com/code-appender/cs-study/assets/51548333/e28135c9-1dbf-46e0-ad58-2db5a89f8f4c)
 
 [[로드 밸런싱에 대해 알아보자!](https://tecoble.techcourse.co.kr/post/2021-11-07-load-balancing/)](https://tecoble.techcourse.co.kr/post/2021-11-07-load-balancing/)
 
@@ -82,7 +82,7 @@ L4/ L7 로드 밸런싱
         - 캐시 저장 (엑세스 고속화 ) : 동일 리퀘스트 시에 캐시에 남아있는 정보를 준다
         - URL 필터링 :  엑세스 필터링을 제공
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5976d3cc-bf8a-4637-b8ab-fb0ab55b645f/Untitled.png)
+![image](https://github.com/code-appender/cs-study/assets/51548333/6ba4a675-2c8d-44cc-a16a-696baf2392a4)
 
 `리버스 프록시` 
 
@@ -92,7 +92,7 @@ L4/ L7 로드 밸런싱
     - 캐시의 저장
     - 시큐리티 대책, 바이러스 대책
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ad948728-5b2f-475c-869e-a978bb788776/Untitled.png)
+![image](https://github.com/code-appender/cs-study/assets/51548333/f201d34f-7b7d-432c-aa77-fdc1c39f923c)
 
 [[프록시(Proxy)란?](https://engineer-mole.tistory.com/288)](https://engineer-mole.tistory.com/288)
 
@@ -172,7 +172,7 @@ IP 주소를 네트워크 및 호스트 주소와 분리한다.
 
 3-way Handshaking
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ea6a0c52-399a-43cd-9d74-14fd57d4915b/Untitled.png)
+![image](https://github.com/code-appender/cs-study/assets/51548333/4fc39202-db49-401d-bbb5-523d6b89beed)
 
 1. 클라이언트는 서버에 접속하는 SYN 패킷을 보낸다. 이때 클라이언트는 SYN 패킷을 보내고 SYN/ACK 응답을 기다리는 SYN_SENT 상태, 서버는 Wait for Client 상태이다.
 2. 서버는 SYN 요청을 받고 클라이언트에게 요청을 수락한다는 ACK와 SYN flag가 설정된 패킷을 발송하고 클라이언트가 ACK으로 응답하기를 기다린다. (서버 : SYN_RECEIVED상태)
@@ -182,7 +182,7 @@ IP 주소를 네트워크 및 호스트 주소와 분리한다.
     
     세션을 종료하기 위해 수행되는 절차
     
-    ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c2ff8897-91c5-438d-a3e3-164db223d62c/Untitled.png)
+    ![image](https://github.com/code-appender/cs-study/assets/51548333/c0f76153-09d7-472d-bf84-f820b322af0a)
     
     1. 클라이언트가 연결을 종료하겠다는 FIN 플래그를 전송한다. (클라이언트 : FIN-WAIT)
     2. 서버는 FIN 플래그를 받고, 일단 확인 메시지 ACK를 보내고 자신의 통신이 끝날 때까지 기다린다.(서버 : CLOSE_WAIT)
@@ -212,7 +212,7 @@ IP 주소를 네트워크 및 호스트 주소와 분리한다.
 
 ## LAN과 WAN의 차이
 
-![https://change-words.tistory.com/entry/LAN-WAN](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/adca9922-34f4-4a03-ab08-5a2c076297f9/Untitled.png)
+![image](https://github.com/code-appender/cs-study/assets/51548333/47e999fb-80a8-4d0f-939d-5ef24707498e)
 
 https://change-words.tistory.com/entry/LAN-WAN
 
@@ -293,8 +293,7 @@ ISP(인터넷 서비스 제공자)가 깔아둔 회선으로 연결해서 사용
 ## DNS서버란?
 
 ### **도메인**
-
-![스크린샷 2023-02-10 오후 6.54.16.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/026e6758-2c4f-48dd-a2c0-861148d55c21/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2023-02-10_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_6.54.16.png)
+![image](https://github.com/code-appender/cs-study/assets/51548333/7fb4315d-751c-4cae-818e-d3228cb50809)
 
 ip주소를 일정한 규칙에 따라 문자형태로 표현하여 **사이트의 이름을 지정**하는것
 
